@@ -1,3 +1,8 @@
+
+- [Wiki Sections](#wiki-sections)
+- [Video Tutorials](#video-tutorials)
+- [Frequently Asked Questions](#frequently-asked-questions)
+
 ## Wiki Sections
 
 - [Installation](Installation)
