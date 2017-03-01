@@ -18,11 +18,11 @@ Cloze Overlapper is an add-on for the spaced-repetition flashcard software [Anki
 
 It basically just reads the input you provide and creates a sequence of flashcards that build on each other. In its most basic configuration it will create a series of cards where each answer will serve as the context cue for the next card in line:
 
-<insert screenshot here>
+![](https://github.com/Glutanimate/cloze-overlapper/raw/master/screenshots/demo1.gif?raw=true)
 
 ### How Do I Use Cloze Overlapper?
 
-This is explained in much greater detail in the [corresponding Wiki section](Usage), but you basically just define a number of items you'd like to cloze, either by supplying them as a linebreak-separated list, or by using the cloze hotkey. The add-on will then do the rest of the work for you.
+This is explained in much greater detail in the [corresponding Wiki section](Use), but you basically just define a number of items you'd like to cloze, either by supplying them as a linebreak-separated list, or by using the cloze hotkey. The add-on will then do the rest of the work for you.
 
 ### How Can Cloze Overlapper Help Me in My Studies?
 
@@ -32,7 +32,7 @@ The add-on is best suited for enumerations and other list types that follow a sp
 
 Both! Each have their own use cases.
 
-[Image occlusions](https://ankiweb.net/shared/info/1111933094) are the best suited for:
+[Image occlusions](https://ankiweb.net/shared/info/1111933094) are best suited for:
 
 - Highly visual information
 - Topics where the spatial relation between items is more important than their exact sequence
