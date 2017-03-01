@@ -20,4 +20,4 @@ For a full video tutorial, covering most points raised in the *Usage* and *Optio
 
 As the tutorial is rather long, I will also be linking each relevant video section in the corresponding Wiki entry when applicable.
 
-*General note: Please understand that some of the points in these video might be out of date. You will always find the most up-to-date information in this Wiki.*
+*General note: Please understand that some of the points in these videos might be out of date. You will always find the most up-to-date information in this Wiki.*
