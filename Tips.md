@@ -1,4 +1,3 @@
- 
 ## Tips
 
 What follows are a number of tips drawn from Piotr Wozniaks [20 rules of formulating knowledge](https://www.supermemo.com/en/articles/20rules) and my own experiences over the past few months of using a simpler version of this add-on. They are by no means complete or exhaustive, but might provide some helpful insights for those starting with the add-on or Anki in general.

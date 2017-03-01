@@ -1,19 +1,18 @@
+## Installation Instructions
+
 <!-- MarkdownTOC -->
 
-- [Installation Instructions](#installation-instructions)
-    - [Using AnkiWeb](#using-ankiweb)
-    - [Manual Installation](#manual-installation)
+- [Installation Using AnkiWeb](#installation-using-ankiweb)
+- [Manual Installation](#manual-installation)
 - [Updating the Add-on](#updating-the-add-on)
 
 <!-- /MarkdownTOC -->
 
-## Installation Instructions
-
-### Using AnkiWeb
+## Installation Using AnkiWeb
 
 Please follow the installation instructions listed under *Download* on [AnkiWeb](https://ankiweb.net/shared/info/).
 
-### Manual Installation
+## Manual Installation
 
 1. Go to *Tools* -> *Add-ons* -> *Open add-ons folder*
 2. Find and delete `Cloze Overlapper.py` and `cloze_overlapper` if they already exist
