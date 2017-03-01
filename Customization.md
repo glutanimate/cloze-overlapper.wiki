@@ -1,6 +1,4 @@
 
-## Customization Outside of the Options Dialog
-
 <!-- MarkdownTOC -->
 
 - [Note Type](#note-type)

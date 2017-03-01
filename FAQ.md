@@ -1,6 +1,4 @@
 
-## Frequently Asked Questions
-
 <!-- MarkdownTOC -->
 
 - [What Is Cloze Overlapper?](#what-is-cloze-overlapper)

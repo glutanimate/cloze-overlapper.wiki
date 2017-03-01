@@ -1,6 +1,4 @@
 
-## Add-on Configuration
-
 <!-- MarkdownTOC -->
 
 - [Using the Settings Menu](#using-the-settings-menu)

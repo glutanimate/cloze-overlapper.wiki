@@ -1,11 +1,11 @@
 ## Wiki Sections
 
-- [Frequently Asked Questions](FAQ)
-- [Tips](Tips)
+- [FAQ](FAQ)
 - [Installation](Installation)
 - [Use](Use)
-- [Configuration](Configuration)
-- [Advanced Customization](Customization)
+- [Settings](Settings)
+- [Customization](Customization)
+- [Tips](Tips)
 - [Troubleshooting](Troubleshooting)
 
 ## Video Tutorials
@@ -16,7 +16,7 @@ For a general introduction to *Cloze Overlapper* please make sure to check out t
 
 For a full video tutorial, covering most points raised in the *Usage* and *Options* sections check out my second video:
 
-[![YouTube: Anki Cloze Overlapper: Full Tutorial](https://i.ytimg.com/vi/QzBoDe3PgAc/mqdefault.jpg)](https://youtu.be/QzBoDe3PgAc)
+[![YouTube: Anki Cloze Overlapper: Full Tutorial](https://i.ytimg.com/vi/ag4Hdnkig8U/mqdefault.jpg)](https://youtu.be/ag4Hdnkig8U)
 
 As the tutorial is rather long, I will also be linking each relevant video section in the corresponding Wiki entry when applicable.
 
