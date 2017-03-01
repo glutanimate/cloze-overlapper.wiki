@@ -1,17 +1,25 @@
 
 <!-- MarkdownTOC -->
 
-- [Installation Using AnkiWeb](#installation-using-ankiweb)
-- [Manual Installation](#manual-installation)
+- [Requirements](#requirements)
+- [Installation](#installation)
+    - [Using AnkiWeb](#using-ankiweb)
+    - [Manually](#manually)
 - [Updating the Add-on](#updating-the-add-on)
 
 <!-- /MarkdownTOC -->
 
-## Installation Using AnkiWeb
+## Requirements
+
+*Cloze Overlapper* requires Anki version 2.0.37 and up to work properly. The alpha releases (Anki 2.1.x) are not supported at this time.
+
+## Installation
+
+### Using AnkiWeb
 
 Please follow the installation instructions listed under *Download* on [AnkiWeb](https://ankiweb.net/shared/info/).
 
-## Manual Installation
+### Manually
 
 1. Go to *Tools* -> *Add-ons* -> *Open add-ons folder*
 2. Find and delete `Cloze Overlapper.py` and `cloze_overlapper` if they already exist
