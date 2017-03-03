@@ -218,7 +218,7 @@ html {
 **Default Back Template**
 
 ```html
-<div class="front">
+<div class="back">
   {{#Title}}<div class="title">{{Title}}</div>{{/Title}}
   <div class="text">
     {{cloze:Text1}}
@@ -242,9 +242,21 @@ html {
     {{cloze:Text19}}
     {{cloze:Text20}}
     {{cloze:Full}}
-    <div class="hidden">
-       <div>{{Original}}</div>
+    <div class="hidden">{{Original}}</div>
+  </div>
+  <div class="extra"><hr></div>
+  <div class="text"><div class="fullhint">{{hint:Original}}</div></div>
+  <div class="extra">
+    {{#Remarks}}
+    <div class="extra-entry">
+      <div class="extra-descr">Remarks</div><div>{{Remarks}}</div>
     </div>
+    {{/Remarks}}
+    {{#Sources}}
+    <div class="extra-entry">
+      <div class="extra-descr">Sources</div><div>{{Sources}}</div>
+    </div>
+    {{/Sources}}
   </div>
 </div>
 <script>

@@ -1,6 +1,7 @@
 
 <!-- MarkdownTOC -->
 
+- [Hotkey Cheat Sheet](#hotkey-cheat-sheet)
 - [Creating Notes](#creating-notes)
 - [Note-specific Settings](#note-specific-settings)
 - [Editing Notes](#editing-notes)
@@ -8,6 +9,22 @@
 <!-- /MarkdownTOC -->
 
 This Wiki section is in the process of being updated. For any missing information please refer to the relevant part of the tutorial video.
+
+## Hotkey Cheat Sheet
+
+These are all the key bindings used by the add-on. They apply when the note editor is active, i.e. either when adding cards, editing them, or viewing them in the browser.
+
+|                               Hotkey                               |                            Action                           |
+|--------------------------------------------------------------------|-------------------------------------------------------------|
+| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>                   | Generate/Preview clozes                                     |
+| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd>                   | Invoke note settings                                        |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>                  | Cloze selected text                                         |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> | Cloze selected text without incrementing index              |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd>                  | Cloze each line in selected text                            |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd> | Cloze each line in selected text without incrementing index |
+| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>                   | Remove clozes in selected text                              |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>.</kbd> | Toggle ordered list and generate clozes                     |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>,</kbd> | Toggle unordered list and generate clozes                   |
 
 ## Creating Notes
 
