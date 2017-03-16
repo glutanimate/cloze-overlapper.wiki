@@ -3,7 +3,7 @@ What follows are a number of tips drawn from Piotr Wozniaks [20 rules of formula
 
 **_Avoid Lists Whenever You Can_**
 
-Not that *Cloze Overlapper* is a bad tool, but technological solutions like this add-on or even Anki itself are no substitute for letting your mind process and synthesize the information at hand. Your brain is great at identifying patterns and connections which might not be obvious at first. Use this to your advantage to break up, categorize, or reorder information, before resorting to rote memorization of an entire list.
+Not that *Cloze Overlapper* is a bad tool, but technical solutions like this add-on or even Anki itself are no substitute for letting your mind process and synthesize the information at hand. Your brain is great at identifying patterns and connections which might not be obvious at first. Use this to your advantage to break up, categorize, or reorder information, before resorting to rote memorization of an entire list.
 
 **_Follow Natural Sequences_**
 
