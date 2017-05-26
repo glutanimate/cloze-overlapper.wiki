@@ -63,6 +63,7 @@ Using the points above, I've constructed a simple algorithm that might help you 
 4. **Can the list be artificially aligned to an arbitrary sequence?**
     1. Can the list be sorted alphabetically?
     2. Can the list be sorted by string length?
+    3. Can the list be sorted by the number of sub-elements?
     3. etc.
     
     Either way: **Proceed with 5**
