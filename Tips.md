@@ -1,4 +1,14 @@
 
+<!-- MarkdownTOC -->
+
+- [General Advice](#general-advice)
+- [Dealing With Lists in Anki - a Simple Algorithm](#dealing-with-lists-in-anki---a-simple-algorithm)
+
+<!-- /MarkdownTOC -->
+
+
+## General Advice
+
 What follows are a number of tips drawn from Piotr Wozniaks [20 rules of formulating knowledge](https://www.supermemo.com/en/articles/20rules) and my own experiences over the past few months of using a simpler version of this add-on. They are by no means complete or exhaustive, but might provide some helpful insights for those starting with the add-on or Anki in general.
 
 **_Avoid Lists Whenever You Can_**
@@ -16,3 +26,43 @@ Unordered lists are notoriously hard to retain in memory, even with tools like *
 This might also be a good point to think about utilizing more advanced memory techniques like mnemonics, the [chain method](https://en.wikipedia.org/wiki/Mnemonic_link_system), or the [method of loci](https://en.wikipedia.org/wiki/Method_of_loci). They should help you build associations where there usually are none.
 
 I'm not very familiar with using the latter two, so if you do end up integrating the add-on with any of these techniques I'd love to [hear about your experiences!](https://anki.tenderapp.com/discussions/add-ons/9407-cloze-overlapper-official-thread)
+
+## Dealing With Lists in Anki - a Simple Algorithm
+
+1. **Can the list be split-up into categories?**
+    - *Yes*
+        + ⇒ Create 1 note for the category titles
+            * < 3 items: consider using a basic note
+            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for each cloze note.
+        + ⇒ Create 1 note for the items of each group
+            * < 3 items: consider using a basic note
+            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for each cloze note.
+    - *No*
+        + **Proceed with 2** for the entire list
+
+2. **Does the list follow a logical sequence?**
+    - *Yes*
+        + ⇒ use **Cloze Overlapper** directly.
+    - *No*
+        + ⇒ **Proceed with 3**.
+
+3. **Can the list be artificially aligned to a meaningful sequence?**
+    1. Can you correlate the items to a temporal or spatial order? (e.g. order of appearance, anatomical axes, method of loci)?
+        + ⇒ use **Cloze Overlapper**, while hinting at the sequence criterion in the question prompt (e.g. "from top to bottom")
+    2. Can you think of a good mnemonic?
+        1. ⇒ Create a **basic note** prompting for the mnemonic **and**
+        2. ⇒ use **Cloze Overlapper**
+    3. Is there any other memorization technique you can employ?
+        1. ⇒ use **Cloze Overlapper** **and**
+        2. ⇒ create additional notes as necessary
+    4. None of the above?
+        - ⇒**Proceed with 4**.
+
+4. **Can the list be artificially aligned to an arbitrary sequence?**
+    1. Can the list be sorted alphabetically?
+    2. Can the list be sorted by string length?
+    3. etc.
+    
+    Either way: **Proceed with 5**
+
+5. **Cram the list as many times as you can and hope for the best**
