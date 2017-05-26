@@ -2,12 +2,12 @@
 <!-- MarkdownTOC -->
 
 - [General Advice](#general-advice)
-- [Dealing With Lists in Anki - a Simple Algorithm](#dealing-with-lists-in-anki---a-simple-algorithm)
+- [Dealing With Lists in Anki - an Algorithm](#dealing-with-lists-in-anki---an-algorithm)
 
 <!-- /MarkdownTOC -->
 
 
-## General Advice
+### General Advice
 
 What follows are a number of tips drawn from Piotr Wozniaks [20 rules of formulating knowledge](https://www.supermemo.com/en/articles/20rules) and my own experiences over the past few months of using a simpler version of this add-on. They are by no means complete or exhaustive, but might provide some helpful insights for those starting with the add-on or Anki in general.
 
@@ -27,16 +27,16 @@ This might also be a good point to think about utilizing more advanced memory te
 
 I'm not very familiar with using the latter two, so if you do end up integrating the add-on with any of these techniques I'd love to [hear about your experiences!](https://anki.tenderapp.com/discussions/add-ons/9407-cloze-overlapper-official-thread)
 
-## Dealing With Lists in Anki - a Simple Algorithm
+### Dealing With Lists in Anki - an Algorithm
 
 1. **Can the list be split-up into categories?**
     - *Yes*
-        + ⇒ Create 1 note for the category titles
+        + ⇒ Create a note for the list of category titles
             * < 3 items: consider using a basic note
-            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for each cloze note.
-        + ⇒ Create 1 note for the items of each group
+            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for the list of category titles.
+        + ⇒ Create a note for each category
             * < 3 items: consider using a basic note
-            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for each cloze note.
+            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for each category.
     - *No*
         + **Proceed with 2** for the entire list
 
@@ -53,10 +53,10 @@ I'm not very familiar with using the latter two, so if you do end up integrating
         1. ⇒ Create a **basic note** prompting for the mnemonic **and**
         2. ⇒ use **Cloze Overlapper**
     3. Is there any other memorization technique you can employ?
-        1. ⇒ use **Cloze Overlapper** **and**
-        2. ⇒ create additional notes as necessary
+        1. ⇒ create additional notes as necessary  **and**
+        2. ⇒ use **Cloze Overlapper**
     4. None of the above?
-        - ⇒**Proceed with 4**.
+        - ⇒ **Proceed with 4**.
 
 4. **Can the list be artificially aligned to an arbitrary sequence?**
     1. Can the list be sorted alphabetically?
