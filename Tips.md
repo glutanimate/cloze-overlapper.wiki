@@ -29,14 +29,14 @@ I'm not very familiar with using the latter two, so if you do end up integrating
 
 ### Dealing With Lists in Anki - an Algorithm
 
-Using the points above, I've constructed a simple algorithm that might help you decide how process lists and enumerations in Anki:
+Using the points above, you can construct a mental algorithm that will help you decide how to process lists and enumerations in Anki. Something like this is what I currently use:
 
 1. **Can the list be split-up into categories?**
     - *Yes*
-        + ⇒ Create a note for the list of category titles
+        1. ⇒ Create a note for the category list **and**
             * < 3 items: consider using a basic note
-            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for the list of category titles.
-        + ⇒ Create a note for each category
+            * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for the category list.
+        2. ⇒ Create a note for each category
             * < 3 items: consider using a basic note
             * ≥ 3 items: consider using an overlapping cloze. **Proceed with 2** for each category.
     - *No*
