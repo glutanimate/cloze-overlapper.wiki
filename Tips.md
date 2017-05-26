@@ -29,6 +29,8 @@ I'm not very familiar with using the latter two, so if you do end up integrating
 
 ### Dealing With Lists in Anki - an Algorithm
 
+Using the points above, I've constructed a simple algorithm that might help you decide how process lists and enumerations in Anki:
+
 1. **Can the list be split-up into categories?**
     - *Yes*
         + ⇒ Create a note for the list of category titles
