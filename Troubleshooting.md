@@ -289,7 +289,7 @@ If you've renamed any of the fields listed in the note template you will have to
 
 ### Random Review Order
 
-Cards only appear sequentially as long as they are in the new queue. Once they enter the learning queue or review queue they will start getting scheduled apart. Anki will also randomize the order of cards within a review session, so if you're reviewing multiple cards on one day they might show up out of order. This is completely normal and just part of how Anki's scheduling works. To change this the add-on would have to perform some pretty extensive modifications to Anki which might a.) interfere with regular reviews and would b.) make the reviewing experience even more incosistent between Anki and its mobile counterparts.
+Cards only appear sequentially as long as they are in the new queue. Once they enter the learning queue or review queue they will start getting scheduled apart. Anki will also randomize the order of cards within a review session, so if you're reviewing multiple cards on one day they might show up out of order. This is completely normal and just part of how Anki's scheduling works. To change this, the add-on would have to perform some pretty extensive modifications to Anki which might a.) interfere with regular reviews and would b.) make the reviewing experience even more inconsistent between Anki and its mobile counterparts.
 
 My advice is this: Just ignore the review order at the start. The great thing about the add-on is that it always provides you with the pertinent context to your items. So even if the cards appear out of order you will still learn to recall the items in sequence. The issue will also resolve itself as your cards start to get spread further apart by Anki.
 
