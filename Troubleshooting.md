@@ -8,9 +8,6 @@
     - [Note Type](#note-type)
     - [Card Template](#card-template)
 - [Specific Issues](#specific-issues)
-  - [Random Review Order](#random-review-order)
-  - [Card Introduction Order on AnkiMobile / AnkiDroid / AnkiWeb](#card-introduction-order-on-ankimobile--ankidroid--ankiweb)
-  - [Empty Cards](#empty-cards)
   - [Note Type Error: Cloze fields are not continuous﻿](#note-type-error-cloze-fields-are-not-continuous﻿)
 
 <!-- /MarkdownTOC -->
@@ -286,28 +283,6 @@ html {
 If you've renamed any of the fields listed in the note template you will have to change the field names accordingly in the Front and Back templates above.
 
 ## Specific Issues
-
-### Random Review Order
-
-Cards only appear sequentially as long as they are in the new queue. Once they enter the learning queue or review queue they will start getting scheduled apart. Anki will also randomize the order of cards within a review session, so if you're reviewing multiple cards on one day they might show up out of order. This is completely normal and just part of how Anki's scheduling works. To change this, the add-on would have to perform some pretty extensive modifications to Anki which might a.) interfere with regular reviews and would b.) make the reviewing experience even more inconsistent between Anki and its mobile counterparts.
-
-My advice is this: Just ignore the review order at the start. The great thing about the add-on is that it always provides you with the pertinent context to your items. So even if the cards appear out of order you will still learn to recall the items in sequence. The issue will also resolve itself as your cards start to get spread further apart by Anki.
-
-There are some scenariors where going through the entire sequence at once could be important, though, e.g. in preparation of an exam. In cases like these I'd advise you to either use Anki's preview window (optionally extended through [Advanced Previewer](https://ankiweb.net/shared/info/544521385)), or to [create a filtered deck](https://apps.ankiweb.net/docs/manual.html#filtered-decks-&-cramming) and sort it by card creation time.
-
-### Card Introduction Order on AnkiMobile / AnkiDroid / AnkiWeb
-
-The introduction order of cards will vary between the desktop release and mobile apps. This is completely normal and caused by the fact that the add-on only has an impact on card scheduling on the desktop release. Add-ons can't influence the schedulers used by mobile apps or AnkiWeb, and so the cards on there will be presented to you just like they would by default, with no modifications applied.
-
-What this means, in effect, is that your new cards might not appear in sequential order, but might rather be interspersed with other cards. Depending on your deck options you might also only be able to see one card per note a day.
-
-The only existing workaround to the first issue is to create a separate deck for each overlapping cloze note. Issue nr. 2, on the other hand, can be addressed by disabling [burying of related cards](https://apps.ankiweb.net/docs/manual.html#siblings-and-burying) in your deck options (both for new cards and review cards).
-
-Please be aware that all of the above is only relevant to the introduction order of new cards. Reviews will always be randomized, regardless of the platform (see [Random Review Order](#random-review-order) for more information).
-
-### Empty Cards
-
-This is completely normal and occurs with any type of cloze note type in Anki, the standard one included. If you delete a cloze deletion on your note, i.e. remove a list item, then Anki will mark that particular card as empty. This is a safety mechanism to prevent you from accidentally deleting a card and its scheduling information. You can remove these empty cards by going to *Tools* → *Empty Cards* from Anki's main menu.
 
 ### Note Type Error: Cloze fields are not continuous﻿
 
