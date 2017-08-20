@@ -94,8 +94,8 @@ By default only the first override is active, but you are free to enable the sec
 
 There are a couple scenarios where your cards might still be undergoing sibling-burying:
 
-1. You've just installed Cloze Overlapper and trying to review some cards. In that case please consider enabling the burying override for reviews. 
-2. You're not using desktop Anki. In that case please consult the [section below](#card-introduction-order-on-ankimobile--ankidroid--ankiweb)
+1. You've just installed Cloze Overlapper and are trying to review some cards. In that case please consider enabling the burying override for reviews. 
+2. You're not using desktop Anki. In that case please consult the [section below](#why-do-i-see-my-cards-in-a-different-order-on-ankimobile--ankidroid--ankiweb)
 
 If none of the above applies then you are likely facing a bug and should either create a [new issue report](https://github.com/glutanimate/cloze-overlapper/issues) or ask for help in the add-on's [official support thread](https://anki.tenderapp.com/discussions/add-ons/9407-cloze-overlapper-official-thread).
 
