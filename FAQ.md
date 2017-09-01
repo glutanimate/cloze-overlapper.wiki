@@ -115,7 +115,7 @@ What this means, in effect, is that your new cards might not appear in sequentia
 
 The only existing workaround to the first issue is to create a separate deck for each overlapping cloze note. Issue no. 2, on the other hand, can be addressed by disabling [burying of related cards](https://apps.ankiweb.net/docs/manual.html#siblings-and-burying) in your deck options (both for new cards and review cards).
 
-Important: All of the above is only pertinent to the introduction order of new cards. Reviews will always be randomized, regardless of the platform (see [Random Review Order](#random-review-order) for more information).
+Important: All of the above is only pertinent to the introduction order of new cards. Reviews will always be randomized, regardless of the platform (see [Why Does Anki Randomize My Reviews?](#why-does-anki-randomize-my-reviews) for more information).
 
 ### What Are Empty Cards and How Do I Deal with Them?
 
